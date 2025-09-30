@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Pl8mate</string>
+    <string name="capture">Capture</string>
+    <string name="open_camera">Open Camera</string>
+    <string name="camera_permission_required">Camera permission is required</string>
+    <string name="detected_fmt">Detected: %1$s</string>
+    <string name="recognition_failed">Recognition failed</string>
+</resources>

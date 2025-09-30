@@ -1,0 +1,46 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+    id 'kotlin-kapt'
+}
+
+android {
+    namespace 'com.example.pl8mateapp'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "com.example.pl8mateapp"
+        minSdk 24
+        targetSdk 36
+        versionCode 1
+        versionName "1.0"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+}
+
+dependencies {
+    implementation libs.androidx.core.ktx
+    implementation libs.androidx.appcompat.v161
+    implementation libs.material.v1110
+    implementation libs.androidx.recyclerview.v132
+
+    // CameraX
+    implementation libs.androidx.camera.core.v123
+    implementation libs.androidx.camera.camera2.v123
+    implementation libs.androidx.camera.lifecycle.v123
+    implementation libs.androidx.camera.view.v123
+
+    // ML Kit Text Recognition
+    implementation libs.text.recognition.v1600
+
+    // Room Database
+    implementation libs.androidx.room.runtime.v252
+    kapt libs.androidx.room.compiler.v252
+}
